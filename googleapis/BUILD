@@ -1,4 +1,4 @@
-load("@rules_proto//buck2:defs.bzl", "proto_library")
+load("@rules_proto//weld:defs.bzl", "proto_library")
 
 http_archive(
     name = "archive",

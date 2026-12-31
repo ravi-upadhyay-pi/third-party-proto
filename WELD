@@ -1,0 +1,13 @@
+repo(name = "third_party_proto")
+
+git_dep(
+    name = "rules_proto",
+    url = "https://github.com/ravi-upadhyay-pi/rules-proto.git",
+    rev = "b51198341240d830ca0d3815e5906e9cf8220049",
+)
+
+git_dep(
+    name = "rules_blood",
+    url = "https://github.com/ravi-upadhyay-pi/rules-blood.git",
+    rev = "bd5bf56e4dd24cbd3f708963f4e66606560b4331",
+)
