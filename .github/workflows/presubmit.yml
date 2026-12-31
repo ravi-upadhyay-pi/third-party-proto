@@ -1,0 +1,15 @@
+name: Presubmit
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  buck2:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ravi-upadhyay-pi/setup-ci/buck2@main
+      - name: Build and test with Buck2
+        run: |
+          buck2 build //...
+          buck2 test //...
