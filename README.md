@@ -35,7 +35,7 @@ For `rules_blood` and `rules_proto`, use the commits in this repository's `WELD`
 ## Usage
 
 ```starlark
-load("@rules_proto//weld:defs.bzl", "proto_library")
+load("@rules_proto//rules:defs.bzl", "proto_library")
 
 proto_library(
     name = "cache_proto",
